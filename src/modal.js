@@ -81,8 +81,6 @@ function showModal(classPokes) {
 						}
 						)
 					}
-					const btn = document.getElementById('arrow')
-					btn.setAttribute('data-balloon-visible', '')
 				}
 			}
 			)
